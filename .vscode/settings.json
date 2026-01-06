@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "lib\\gson-2.8.9.jar",
+        "c:\\Users\\franc\\OneDrive\\Área de Trabalho\\ED2\\lib\\gson-2.8.9.jar"
+    ]
+}
